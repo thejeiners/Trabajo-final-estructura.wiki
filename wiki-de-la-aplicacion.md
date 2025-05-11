@@ -4,7 +4,7 @@ Descripción General
 Esta es una aplicación web de agenda diseñada para gestionar tareas diarias.
 Actualmente implementa:
 - Interfaz en HTML y CSS moderna
-- Lista enlazada para gestionar tareas del día lunes
+- Lista enlazada para gestionar tareas del día a dia
 - Botón para añadir tareas dinámicamente
 - Botón funcional para eliminar tareas seleccionadas
 
